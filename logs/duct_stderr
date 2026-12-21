@@ -1,0 +1,31 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 20:24:38,442 [    INFO] Validating 5 files
+2026-12-21 20:24:47,573 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:47,743 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:47,901 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:48,050 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:48,190 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:58,606 [    INFO] [1/5] sub-cell1/sub-cell1_image.nwb: OK
+2026-12-21 20:24:59,544 [    INFO] [2/5] sub-cell2/sub-cell2_image.nwb: OK
+2026-12-21 20:24:59,922 [    INFO] [3/5] sub-cell3/sub-cell3_image.nwb: OK
+2026-12-21 20:25:00,255 [    INFO] [4/5] sub-cell5/sub-cell5_image.nwb: OK
+2026-12-21 20:25:00,533 [    INFO] [5/5] sub-cell4/sub-cell4_image.nwb: OK
+2026-12-21 20:25:01,178 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 5
+By severity:
+  INFO: 5
+By validator:
+  dandi: 5
+By standard:
+  DANDI-LAYOUT: 5
+2026-12-21 20:25:01,179 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.24.35Z-4042.log
+2026-12-21 20:25:01,902 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.25.01Z-6406.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
